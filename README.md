@@ -1,17 +1,2 @@
-# twintalk
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# TwinTalk
+TwinTalk is a private real-time chat app for two users, built with SwiftUI and Firebase. It focuses on meaningful communication through features like mood sharing, daily photos, and reactions, creating a personal, distraction-free space for deeper emotional connection.
